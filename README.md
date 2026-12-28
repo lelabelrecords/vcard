@@ -2,7 +2,7 @@
 
 Carte de visite du **Le Label Records** au format [vCard 4.0 (RFC 6350)](https://www.rfc-editor.org/rfc/rfc6350) : [le-label-records.vcf](le-label-records.vcf).
 
-- Dépôt GitHub : [lelabelrecords-stack/vcard](https://github.com/lelabelrecords-stack/vcard)
+- Dépôt GitHub : [lelabelrecords/vcard](https://github.com/lelabelrecords/vcard)
 - Site : [https://le-label.org](https://le-label.org)
 
 ## Contenu de la vCard
@@ -10,7 +10,7 @@ Carte de visite du **Le Label Records** au format [vCard 4.0 (RFC 6350)](https:/
 - Nom / organisation : Le Label Records (label indépendant, Nîmes)
 - E-mails : `le.label.contact@gmail.com` (contact) et `lelabel@le-label.org` (démos)
 - Adresse : 8 rue Nationale, 30000 Nîmes, France
-- URLs : site `le-label.org` et dépôt GitHub `lelabelrecords-stack/vcard`
+- URLs : site `le-label.org` et dépôt GitHub `lelabelrecords/vcard`
 - Réseaux : Bandcamp, Linktree, YouTube
 
 ## Import du fichier .vcf
@@ -55,7 +55,7 @@ Le dépôt est 100 % statique (aucun build) et prêt à être servi tel quel par
 
 Configuration (dashboard Cloudflare, après merge de la PR #1 sur `main`) :
 
-1. Workers & Pages → Create application → Pages → Connect to Git → dépôt `lelabelrecords-stack/vcard`, branche `main`.
+1. Workers & Pages → Create application → Pages → Connect to Git → dépôt `lelabelrecords/vcard`, branche `main`.
 2. Build settings : **Build command** vide, **Build output directory** = `.`
 3. Premier déploiement → URL `https://<projet>.pages.dev` ; domaine perso optionnel (ex. `vcard.le-label.org`) via Custom domains.
 

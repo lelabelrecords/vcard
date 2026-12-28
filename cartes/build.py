@@ -46,7 +46,7 @@ COMMON = {
     "email": "lelabel@le-label.org",
     "adr": ";;8 rue Nationale;Nîmes;;30000;France",
     "url_site": "https://le-label.org",
-    "url_repo": "https://github.com/lelabelrecords-stack/vcard",
+    "url_repo": "https://github.com/lelabelrecords/vcard",
     "linktree": "https://linktr.ee/le.label",
     "bandcamp": "https://lelabelrecords.bandcamp.com/",
     "note": (
@@ -144,7 +144,7 @@ __PHOTO__
   <text x="72" y="1148" font-family="Archivo, Helvetica, Arial, sans-serif" font-weight="500" font-size="32" fill="__RED__">8 rue Nationale, 30000 Nîmes</text>
   <rect x="72" y="1192" width="936" height="96" fill="__RED__"/>
   <text x="540" y="1252" text-anchor="middle" font-family="Archivo Black, Archivo, Helvetica, Arial, sans-serif" font-size="34" letter-spacing="3" fill="__WHITE__">AJOUTER AUX CONTACTS — .VCF</text>
-  <text x="540" y="1308" text-anchor="middle" font-family="Archivo, Helvetica, Arial, sans-serif" font-weight="500" font-size="22" letter-spacing="2" fill="__RED__">github.com/lelabelrecords-stack/vcard</text>
+  <text x="540" y="1308" text-anchor="middle" font-family="Archivo, Helvetica, Arial, sans-serif" font-weight="500" font-size="22" letter-spacing="2" fill="__RED__">github.com/lelabelrecords/vcard</text>
 </svg>
 """
 
@@ -242,7 +242,7 @@ HTML_TEMPLATE = """<!doctype html>
       <button class="button" id="add" type="button">Ajouter aux contacts — .vcf</button>
       <a class="button button--ghost" href="__SLUG__.vcf" download="__SLUG__.vcf">Télécharger la vCard (.vcf)</a>
       <div class="card-foot">
-        <a href="https://github.com/lelabelrecords-stack/vcard">github.com/lelabelrecords-stack/vcard</a>
+        <a href="https://github.com/lelabelrecords/vcard">github.com/lelabelrecords/vcard</a>
         <a href="./">Les deux cartes</a>
       </div>
     </main>
@@ -259,7 +259,7 @@ HTML_TEMPLATE = """<!doctype html>
         "EMAIL;TYPE=work:lelabel@le-label.org",
         "ADR;TYPE=work:;;8 rue Nationale;Nîmes;;30000;France",
         "URL:https://le-label.org",
-        "URL:https://github.com/lelabelrecords-stack/vcard",
+        "URL:https://github.com/lelabelrecords/vcard",
         "SOCIALPROFILE;TYPE=linktree:https://linktr.ee/le.label",
         "SOCIALPROFILE;TYPE=bandcamp:https://lelabelrecords.bandcamp.com/",
         "NOTE:Le Label Records — label indépendant à Nîmes, co-dirigé par Christophe Bonnici et Roxane Gire. Émission radio Le Label². 100 % des royalties nettes de distribution vont aux groupes.",
